@@ -12,9 +12,9 @@ Ingeniera de Telecomunicación (UC3M) interesada en la **inteligencia artificial
 Aplicación web que convierte apuntes en PDF en un plan de estudio con resúmenes, flashcards y tests generados por IA. Backend que integra varios LLM (Groq, Gemini, Mistral) con streaming, caché y control de cuota.
 `React` `Node.js` `Express` `Supabase` `LLM`
 
-**[Asistente de narrativa con IA para juegos de rol de mesa](https://github.com/Pbr5/NOMBRE-DEL-REPO)** · *Trabajo de Fin de Grado*
-Fine-tuning de Meta Llama 3 con LoRA/QLoRA para ayudar a directores de juego y jugadores de TTRPG con la narrativa. Inferencia local con Ollama, aplicación web integrada y evaluación con usuarios reales.
-`Python` `Llama 3` `LoRA` `Ollama` `LLM`
+**[Asistente con IA para juegos de rol de mesa](https://github.com/Pbr5/tfg)** · *Trabajo de Fin de Grado*
+Aplicación para directores de juego y jugadores que escucha las partidas en directo, genera notas automáticamente y ayuda con las reglas y la creación de contenido. Usa un modelo Meta Llama 3 ajustado con LoRA/QLoRA y ejecutado en local con Ollama, y se evaluó con usuarios reales.
+`React` `TypeScript` `Python` `Llama 3` `LoRA` `Ollama`
 
 **[PalabrIA v2](https://github.com/Pbr5/PalabrIAv2)**
 Herramienta de IA para el análisis y la mejora de la escritura académica.
