@@ -22,9 +22,13 @@ Herramienta de IA para el análisis y la mejora de la escritura académica.
 
 ## 🛠️ Tecnologías
 
-**Lenguajes:** Python · Java · JavaScript · C · C++ · MATLAB
-**IA:** integración de LLM · fine-tuning (LoRA / QLoRA) · Ollama
-**Desarrollo:** React · Node.js · Express · Spring · APIs REST · SQL · SPARQL · Git · Jenkins
+**Lenguajes de programación:** C · C++ · Python · Java · JavaScript · MATLAB
+**Inteligencia artificial:** fine-tuning de LLM (LoRA / QLoRA) · integración de APIs de LLM (Groq, Gemini, Mistral) · preprocesamiento de datasets · evaluación de modelos · Ollama
+**Datos:** modelado de datos · SQL · SPARQL · Supabase
+**Desarrollo web:** HTML · CSS · React · Node.js · Express · Spring · Material-UI · Sass
+**Redes y protocolos:** TCP/IP · ARP · IPv4 · UDP · RIPv2 · BGP · MQTT · SIP
+**Programación de sistemas:** procesos y threads · sincronización (mutex, semáforos) · sockets
+**Sistemas y herramientas:** Linux · Git · SVN · Maven · Jenkins · JUnit
 
 ## 📫 Contacto
 
