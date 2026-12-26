@@ -3,7 +3,6 @@
 Ingeniera de Telecomunicación (UC3M) interesada en la **inteligencia artificial** y el **desarrollo de software**. Me gusta diseñar soluciones completas, desde la idea hasta que funcionan en producción.
 
 - 🎓 Máster en Ingeniería de Telecomunicación (UC3M, 2025 - 2027) · Grado en Ingeniería Telemática
-- 🔬 Trabajo en PALABRIA (UC3M), una herramienta de IA para mejorar la escritura académica
 - 📍 Madrid
 
 ## 🚀 Proyectos destacados
